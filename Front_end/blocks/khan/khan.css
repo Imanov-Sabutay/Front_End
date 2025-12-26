@@ -1,0 +1,183 @@
+.khan {
+  padding: 100px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.khan__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.khan__author {
+  margin: 0 0 10px 0;
+  padding: 0;
+  font-size: 30px;
+  line-height: 42px;
+  font-weight: 400;
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+.khan__title {
+  margin: 0 0 50px 0;
+  padding: 0;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 60px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: #00ffff;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.khan__quote {
+  margin: 0 0 36px 0;
+  padding: 0;
+  width: 790px;
+  max-width: 100%;
+  font-size: 24px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #c0c0c0;
+  border-left: 3px solid #00ffff;
+  padding-left: 30px;
+  box-shadow: -5px 0 15px rgba(0, 255, 255, 0.1);
+}
+
+.khan__quote-author {
+  margin: 0 0 10px 0;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1.15;
+  font-weight: 600;
+  color: #ff00ff;
+  text-shadow: 0 0 10px rgba(255, 0, 255, 0.3);
+}
+
+.khan__quote-author-subline {
+  margin: 0 0 68px 0;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1.15;
+  font-weight: 400;
+  color: #a0a0a0;
+}
+
+.khan__book-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+  perspective: 1500px;
+  transform-style: preserve-3d;
+}
+
+.khan__book-pic {
+  width: 620px;
+  height: 608px;
+  max-width: 100%;
+  border: 2px solid var(--color-border-cyan);
+  border-radius: 8px;
+  object-fit: contain;
+  object-position: center;
+  box-shadow: var(--shadow-cyan-md);
+  background: rgba(10, 10, 10, 0.5);
+  transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1), 
+              box-shadow 0.5s ease,
+              border-color 0.5s ease;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transform: perspective(1500px) rotateY(0deg) rotateX(0deg);
+}
+
+.khan__book-pic:hover {
+  transform: perspective(1500px) rotateY(-15deg) rotateX(5deg) translateZ(50px) scale(1.05);
+  box-shadow: 
+    0 20px 60px rgba(0, 255, 255, 0.4),
+    0 0 80px rgba(0, 255, 255, 0.3),
+    inset 0 0 30px rgba(0, 255, 255, 0.1);
+  border-color: var(--color-accent-cyan);
+}
+
+.khan__buy-link {
+  display: inline-block;
+  padding: 20px 40px;
+  font-size: 30px;
+  line-height: 42px;
+  font-weight: 600;
+  color: var(--color-accent-cyan);
+  text-decoration: none;
+  border: 2px solid var(--color-accent-cyan);
+  border-radius: 4px;
+  background: transparent;
+  transition: var(--transition-default);
+  box-shadow: var(--shadow-cyan-md);
+  align-self: flex-start;
+  cursor: pointer;
+}
+
+.khan__buy-link:hover {
+  color: var(--color-bg-dark);
+  background: var(--color-accent-cyan);
+  box-shadow: var(--shadow-cyan-lg);
+}
+
+@media screen and (max-width: 1024px) {
+  .khan {
+    padding: 80px 30px;
+  }
+
+  .khan__title {
+    font-size: 48px;
+  }
+
+  .khan__quote {
+    font-size: 20px;
+    width: 100%;
+  }
+
+  .khan__book-container {
+    flex-direction: column;
+    perspective: 1200px;
+  }
+
+  .khan__book-pic {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 620 / 608;
+  }
+
+  .khan__book-pic:hover {
+    transform: perspective(1200px) rotateY(-10deg) rotateX(3deg) translateZ(30px) scale(1.03);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .khan {
+    padding: 60px 20px;
+  }
+
+  .khan__author {
+    font-size: 24px;
+  }
+
+  .khan__title {
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+
+  .khan__quote {
+    font-size: 18px;
+    padding-left: 20px;
+  }
+
+  .khan__quote-author,
+  .khan__quote-author-subline {
+    font-size: 20px;
+  }
+
+  .khan__buy-link {
+    font-size: 20px;
+    padding: 15px 30px;
+  }
+}
+

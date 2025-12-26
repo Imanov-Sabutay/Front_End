@@ -1,0 +1,77 @@
+.video {
+  padding: 100px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.video__subtitle {
+  margin: 0 0 30px 0;
+  padding: 0;
+  text-align: center;
+  font-size: 20px;
+  color: #c0c0c0;
+}
+
+.video__preview {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid rgba(0, 255, 255, 0.3);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+}
+
+.video__preview-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+  filter: brightness(0.8) contrast(1.1);
+}
+
+.video__preview:hover .video__preview-image {
+  opacity: 1;
+}
+
+.video__container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border: 2px solid rgba(0, 255, 255, 0.3);
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+}
+
+.video__iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+@media screen and (max-width: 1024px) {
+  .video {
+    padding: 80px 30px;
+  }
+
+  .video__subtitle {
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .video {
+    padding: 60px 20px;
+  }
+
+  .video__subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+}
+
